@@ -6,8 +6,7 @@ $kernel = \AspectMock\Kernel::getInstance();
 $kernel->init([
     'debug' => true,
     'cacheDir' => '/tmp/l4-sample',
-    'includePaths' => [__DIR__.'/../vendor/laravel', __DIR__.'/../app'],
-    'excludePaths' => [__DIR__]
+    'includePaths' => [__DIR__.'/../vendor/laravel', __DIR__.'/../app']
 ]);
 
 ?>
@@ -17,6 +16,7 @@ $kernel->init([
 # Yii2
 
 ``` php
+<?php
 define('YII_ENV', 'test');
 
 $kernel = AspectMock\Kernel::getInstance();
@@ -25,6 +25,7 @@ $kernel->init([
     'includePaths' => [__DIR__.'/../common'],
 ]);
 $kernel->loadFile(__DIR__ . '/../vendor/yiisoft/yii2/yii/Yii.php');
+?>
 ```
 [Repo](https://github.com/DavertMik/Yii2-AspectMock)
 
@@ -40,7 +41,6 @@ $kernel->init([
     'appDir' => __DIR__ . '/../',
     'excludePaths' => [
         __DIR__ . '/../config',
-        __DIR__ . '/../vendor/codeception/aspect-mock',
         __DIR__ . '/../runtime',
         __DIR__ . '/../vendor/yiisoft/yii/framework/base/CComponent.php',
     ],
