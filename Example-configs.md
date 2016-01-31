@@ -24,7 +24,7 @@ $kernel->init([
     'debug' => true,
     'includePaths' => [__DIR__.'/../common'],
 ]);
-$kernel->loadFile(__DIR__ . '/../vendor/yiisoft/yii2/yii/Yii.php');
+$kernel->loadFile(__DIR__ . '/../vendor/yiisoft/yii2/Yii.php');
 ?>
 ```
 [Repo](https://github.com/DavertMik/Yii2-AspectMock)
